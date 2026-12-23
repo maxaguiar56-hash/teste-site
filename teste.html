@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Site Teste - Termux</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #f5f7fb;
+      color: #1f2937;
+      max-width: 680px;
+      margin: 48px auto;
+      padding: 0 16px;
+      line-height: 1.6;
+    }
+
+    .card {
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 24px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      color: #2563eb;
+      background: #eff6ff;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.75rem;
+    }
+
+    p {
+      margin: 0 0 16px;
+    }
+
+    button {
+      padding: 10px 16px;
+      font-size: 1rem;
+      font-weight: 600;
+      color: #ffffff;
+      background: #2563eb;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #1d4ed8;
+    }
+
+    #status {
+      margin-top: 16px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #0f172a;
+      min-height: 1.5em;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <span class="badge">TESTE 01</span>
+    <h1>Oi, Miguel!</h1>
+    <p>Se estiver funcionando, manda o número no Zap.</p>
+    <button id="btn" type="button">Sortear número</button>
+    <p id="status" aria-live="polite">Nenhum número sorteado ainda.</p>
+  </main>
+
+  <script>
+    const btn = document.getElementById("btn");
+    const status = document.getElementById("status");
+
+    btn.addEventListener("click", () => {
+      const numeroAleatorio = Math.floor(Math.random() * 100) + 1;
+      status.textContent = `Número sorteado: ${numeroAleatorio}`;
+    });
+  </script>
+</body>
+</html>
