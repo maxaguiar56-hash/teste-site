@@ -1,0 +1,23 @@
+body {
+      font-family: system-ui, -apple-system, sans-serif;
+        min-height: 100vh;
+          margin: 0;
+            padding: 48px 16px;
+              line-height: 1.6;
+                color: #f8fafc;
+                  background:
+                      linear-gradient(rgba(15, 23, 42, 0.65), rgba(15, 23, 42, 0.65)),
+                          url("IMG-20261222-WA0150.jpg") center / cover no-repeat fixed;
+                          
+                          .card {
+                              max-width: 680px;
+                                margin: 0 auto;
+                                  background: rgba(255, 255, 255, 0.92);
+                                    color: #1f2937;
+                                      border: 1px solid rgba(255, 255, 255, 0.4);
+                                        border-radius: 12px;
+                                          padding: 24px;
+                                            backdrop-filter: blur(6px);
+                                            }
+
+}
